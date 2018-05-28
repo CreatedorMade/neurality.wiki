@@ -13,7 +13,7 @@ Neural network creation with Neurality is broken down into four steps.
 4. Simulation - Use `setInput()`, `getOutput()` and `tick()` to simulate your networks
 
 ## Creating custom neurons
->Neurality does not come with any actual neuron classes - `AbstractNeuron` is abstract and cannot be instantiated, while `EntryNeuron` and `ExitNeuron` are private and inaccessible. In order to add functionality, you must create your own neurons. Fortunately, this process is extremely easy.
+Neurality does not come with any actual neuron classes - `AbstractNeuron` is abstract and cannot be instantiated, while `EntryNeuron` and `ExitNeuron` are private and inaccessible. In order to add functionality, you must create your own neurons. Fortunately, this process is extremely easy.
 
 To start, let's create a new class that extends `AbstractNeuron`. If your IDE has the ability, you should auto-generate a constructor and inherited abstract methods. The result should look something like this:
 
